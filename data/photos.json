@@ -1,0 +1,65 @@
+[
+  {
+    "id": "1",
+    "title": "Американо",
+    "vendor_code": "111",
+    "description": "100% арабика",
+    "img": "./images/americano.png"
+  },
+  {
+    "id": "2",
+    "title": "Каппучино",
+    "vendor_code": "222",
+    "description": "Смесь арабики и робусты",
+    "img": "./images/cappuchino.png"
+  },
+  {
+    "id": "3",
+    "title": "Какао",
+    "vendor_code": "333",
+    "description": "100% какао-порошок",
+    "img": "./images/kakao.png"
+  },
+  {
+    "id": "4",
+    "title": "Латте",
+    "vendor_code": "444",
+    "description": "Смесь арабики и робусты",
+    "img": "./images/latte.png"
+  },
+  {
+    "id": "5",
+    "title": "Холодное Кофе",
+    "vendor_code": "555",
+    "description": "100% арабика",
+    "img": "./images/ice_latte.png"
+  },
+  {
+    "id": "6",
+    "title": "Чизкейк Ягодный",
+    "vendor_code": "4446e",
+    "description": "Сладкие только ягоды",
+    "img": "./images/berry.png"
+  },
+  {
+    "id": "7",
+    "title": "Чизкейк Карамельный",
+    "vendor_code": "777",
+    "description": "Очень сладкий",
+    "img": "./images/caramel.png"
+  },
+  {
+    "id": "8",
+    "title": "Чизкейк Шоколадный",
+    "vendor_code": "888",
+    "description": "Стандартная сладость",
+    "img": "./images/chocolate.png"
+  },
+  {
+    "id": "9",
+    "title": "Чизкейк Нью-Йорк",
+    "vendor_code": "999",
+    "description": "Не сладкий",
+    "img": "./images/new-york.png"
+  }
+]
