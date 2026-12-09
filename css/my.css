@@ -9,5 +9,9 @@
 }
 
 .card-bottom {
-    margin-top: auto;
+    margin-top: -15px;
+}
+#node_for_insert .card-bottom {
+    width: 180px;
+    align-self: center;
 }
