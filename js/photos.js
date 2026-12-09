@@ -10,7 +10,7 @@ fetch("./data/photos.json")
           <p class="card-text text-muted" style="font-size: 1em;">${product.description}</p>
             <input type="hidden" name="vendor_code" value="${product.vendor_code}">
             <p class="card-text mb-0">Заказать
-              <input class="w-25" type="number" name="оценка" value="0" min="0" max="10">
+              <input class="w-25" type="number" name="заказ" value="0" min="0" max="10">
             </p>
           </div>
           
