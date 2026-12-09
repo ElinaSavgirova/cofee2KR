@@ -11,7 +11,18 @@
 .card-bottom {
     margin-top: -15px;
 }
+#node_for_insert li img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+}
 #node_for_insert .card-bottom {
     width: 180px;
     align-self: center;
+    display: flex;
+    flex-direction: column;
+    height: 140px;
+}
+#node_for_insert .card-bottom > p.card-text {
+    margin-top: auto !important;
 }
